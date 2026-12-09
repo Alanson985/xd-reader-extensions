@@ -1,0 +1,104 @@
+{
+ "extensions": [
+  {
+   "apk": "apks/XD_Ext-inmanga-v1.3.apk",
+   "description": "Manga en español desde InManga.",
+   "name": "InManga",
+   "package": "com.xdreader.ext.inmanga",
+   "size": 20907,
+   "sources": [
+    "InManga"
+   ],
+   "versionCode": 4,
+   "versionName": "1.3"
+  },
+  {
+   "apk": "apks/XD_Ext-archive-v1.2.apk",
+   "description": "Libros en español (EPUB) desde Internet Archive.",
+   "name": "Internet Archive",
+   "package": "com.xdreader.ext.archive",
+   "size": 16811,
+   "sources": [
+    "Internet Archive (libros ES)"
+   ],
+   "versionCode": 3,
+   "versionName": "1.2"
+  },
+  {
+   "apk": "apks/XD_Ext-lectormanga-v1.5.apk",
+   "description": "Cómics y manga en español desde LectorManga (y sus variantes +18).",
+   "name": "LectorManga",
+   "package": "com.xdreader.ext.lectormanga",
+   "size": 25003,
+   "sources": [
+    "LectorManga",
+    "LectorManga Manga",
+    "LectorManga +18",
+    "LectorManga Manga +18"
+   ],
+   "versionCode": 6,
+   "versionName": "1.5"
+  },
+  {
+   "apk": "apks/XD_Ext-opds-v1.2.apk",
+   "description": "Libros en EPUB desde catálogos OPDS: Project Gutenberg en español viene cargado y podés sumar otros catálogos desde el engranaje.",
+   "name": "Libros OPDS",
+   "package": "com.xdreader.ext.opds",
+   "size": 20907,
+   "sources": [
+    "Project Gutenberg (ES)",
+    "Catálogos OPDS propios"
+   ],
+   "versionCode": 3,
+   "versionName": "1.2"
+  },
+  {
+   "apk": "apks/XD_Ext-madara-v1.4.apk",
+   "description": "Motor para sitios Madara (WP-Manga): Inventario Oculto, Ragnarok Scanlation, Kazokuden, Hades / LatamToon, y la zona +18 de Mundo Manhwa y ApollComics. Admite un sitio Madara propio desde el engranaje.",
+   "name": "Madara",
+   "package": "com.xdreader.ext.madara",
+   "size": 33195,
+   "sources": [
+    "Inventario Oculto (Madara)",
+    "Ragnarok Scanlation (Madara)",
+    "Kazokuden (Madara)",
+    "Hades / LatamToon (Madara)",
+    "Mundo Manhwa +18 (Madara)",
+    "ApollComics +18 (Madara)",
+    "Kazokuden +18 (Madara)"
+   ],
+   "versionCode": 5,
+   "versionName": "1.4"
+  },
+  {
+   "apk": "apks/XD_Ext-mangadex-v1.5.apk",
+   "description": "Manga, manhwa y manhua en español desde MangaDex, separados por tipo (y sus variantes +18).",
+   "name": "MangaDex",
+   "package": "com.xdreader.ext.mangadex",
+   "size": 20907,
+   "sources": [
+    "MangaDex · Manga",
+    "MangaDex · Manhwa",
+    "MangaDex · Manhua",
+    "MangaDex Manga +18",
+    "MangaDex Manhwa +18",
+    "MangaDex Manhua +18"
+   ],
+   "versionCode": 6,
+   "versionName": "1.5"
+  },
+  {
+   "apk": "apks/XD_Ext-manhwaweb-v1.6.apk",
+   "description": "Manhwa en español desde ManhwaWeb (y su variante +18).",
+   "name": "ManhwaWeb",
+   "package": "com.xdreader.ext.manhwaweb",
+   "size": 20907,
+   "sources": [
+    "ManhwaWeb",
+    "ManhwaWeb +18"
+   ],
+   "versionCode": 7,
+   "versionName": "1.6"
+  }
+ ]
+}
