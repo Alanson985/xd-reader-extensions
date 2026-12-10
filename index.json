@@ -27,7 +27,7 @@
    "versionName": "1.0"
   },
   {
-   "apk": "apks/XD_Ext-hmcdrscan-v1.0.apk",
+   "apk": "apks/XD_Ext-hmcdrscan-v1.1.apk",
    "description": "Manga en español desde HOMOcdrs (API pública del sitio), con su zona +18 separada por géneros del propio sitio. Requiere XD_Reader v2.3.0 o más nueva.",
    "name": "HOMOcdrs",
    "package": "com.xdreader.ext.hmcdrscan",
@@ -36,8 +36,8 @@
     "HOMOcdrs",
     "HOMOcdrs +18"
    ],
-   "versionCode": 1,
-   "versionName": "1.0"
+   "versionCode": 2,
+   "versionName": "1.1"
   },
   {
    "apk": "apks/XD_Ext-heavenmanga-v1.1.apk",
@@ -157,7 +157,7 @@
    "versionName": "1.2"
   },
   {
-   "apk": "apks/XD_Ext-loscomics-v1.0.apk",
+   "apk": "apks/XD_Ext-loscomics-v1.1.apk",
    "description": "Catálogo grande de manhwa en español desde LosComics, con su zona +18 separada por el propio sitio. Requiere XD_Reader v2.3.0 o más nueva.",
    "name": "LosComics",
    "package": "com.xdreader.ext.loscomics",
@@ -166,8 +166,8 @@
     "LosComics",
     "LosComics +18"
    ],
-   "versionCode": 1,
-   "versionName": "1.0"
+   "versionCode": 2,
+   "versionName": "1.1"
   },
   {
    "apk": "apks/XD_Ext-mhscans-v1.0.apk",
@@ -270,17 +270,17 @@
    "versionName": "1.0"
   },
   {
-   "apk": "apks/XD_Ext-manhwaonline-v1.0.apk",
+   "apk": "apks/XD_Ext-manhwaonline-v1.1.apk",
    "description": "Manhwa en español tras Cloudflare (pide verificar en la app), con su zona +18 separada por el propio sitio. Requiere XD_Reader v2.3.0 o más nueva.",
    "name": "ManhwaOnline",
    "package": "com.xdreader.ext.manhwaonline",
-   "size": 29099,
+   "size": 33195,
    "sources": [
     "ManhwaOnline",
     "ManhwaOnline +18"
    ],
-   "versionCode": 1,
-   "versionName": "1.0"
+   "versionCode": 2,
+   "versionName": "1.1"
   },
   {
    "apk": "apks/XD_Ext-manhwaweb-v1.6.apk",
@@ -308,7 +308,7 @@
    "versionName": "1.1"
   },
   {
-   "apk": "apks/XD_Ext-nanase-v1.0.apk",
+   "apk": "apks/XD_Ext-nanase-v1.1.apk",
    "description": "Manga en español desde Nanase Project, con su zona +18 separada por el propio sitio. Requiere XD_Reader v2.3.0 o más nueva.",
    "name": "Nanase Project",
    "package": "com.xdreader.ext.nanase",
@@ -317,8 +317,8 @@
     "Nanase Project",
     "Nanase Project +18"
    ],
-   "versionCode": 1,
-   "versionName": "1.0"
+   "versionCode": 2,
+   "versionName": "1.1"
   },
   {
    "apk": "apks/XD_Ext-omniscient-v1.0.apk",
@@ -411,29 +411,29 @@
    "versionName": "1.0"
   },
   {
-   "apk": "apks/XD_Ext-spnmanga-v1.0.apk",
+   "apk": "apks/XD_Ext-spnmanga-v1.1.apk",
    "description": "Manga en español tras Cloudflare (pide verificar en la app); sin marca +18 por ítem, vive solo en la zona +18. Requiere XD_Reader v2.3.0 o más nueva.",
    "name": "SpnManga",
    "package": "com.xdreader.ext.spnmanga",
-   "size": 29099,
+   "size": 33195,
    "sources": [
     "SpnManga +18"
    ],
-   "versionCode": 1,
-   "versionName": "1.0"
+   "versionCode": 2,
+   "versionName": "1.1"
   },
   {
-   "apk": "apks/XD_Ext-submanhwa-v1.0.apk",
+   "apk": "apks/XD_Ext-submanhwa-v1.1.apk",
    "description": "Manhwa en español desde SubManhwa; la bandera adulta del propio sitio separa la zona +18. Las novelas de texto quedan fuera.",
    "name": "SubManhwa",
    "package": "com.xdreader.ext.submanhwa",
-   "size": 20907,
+   "size": 29099,
    "sources": [
     "SubManhwa",
     "SubManhwa +18"
    ],
-   "versionCode": 1,
-   "versionName": "1.0"
+   "versionCode": 2,
+   "versionName": "1.1"
   },
   {
    "apk": "apks/XD_Ext-uchuujin-v1.0.apk",
