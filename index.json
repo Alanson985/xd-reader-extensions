@@ -132,7 +132,7 @@
    "versionName": "1.5"
   },
   {
-   "apk": "apks/XD_Ext-mangaball-v1.0.apk",
+   "apk": "apks/XD_Ext-mangaball-v1.1.apk",
    "description": "Manhwa, manga y manhua en español desde MangaBall, separados por tipo y con su zona +18 marcada por el propio sitio (is18plus).",
    "name": "MangaBall",
    "package": "com.xdreader.ext.mangaball",
@@ -145,8 +145,8 @@
     "MangaBall Manga +18",
     "MangaBall Manhua +18"
    ],
-   "versionCode": 1,
-   "versionName": "1.0"
+   "versionCode": 2,
+   "versionName": "1.1"
   },
   {
    "apk": "apks/XD_Ext-mangadex-v1.5.apk",
