@@ -40,7 +40,7 @@
    "versionName": "1.0"
   },
   {
-   "apk": "apks/XD_Ext-heavenmanga-v1.0.apk",
+   "apk": "apks/XD_Ext-heavenmanga-v1.1.apk",
    "description": "Manhwa en español desde HeavenManga, con su zona +18 separada según la clasificación del propio sitio. Requiere XD_Reader v2.3.0 o más nueva.",
    "name": "HeavenManga",
    "package": "com.xdreader.ext.heavenmanga",
@@ -49,8 +49,8 @@
     "HeavenManga",
     "HeavenManga +18"
    ],
-   "versionCode": 1,
-   "versionName": "1.0"
+   "versionCode": 2,
+   "versionName": "1.1"
   },
   {
    "apk": "apks/XD_Ext-ikuhentai-v1.0.apk",
@@ -129,19 +129,19 @@
    "versionName": "1.0"
   },
   {
-   "apk": "apks/XD_Ext-leermanhwas-v1.0.apk",
+   "apk": "apks/XD_Ext-leermanhwas-v1.1.apk",
    "description": "Manhwa en español desde LeerManhwas y TMOManhwa (misma plataforma), con su zona +18 separada por sección en cada sitio.",
    "name": "LeerManhwas",
    "package": "com.xdreader.ext.leermanhwas",
-   "size": 25003,
+   "size": 29099,
    "sources": [
     "LeerManhwas",
     "LeerManhwas +18",
     "TMOManhwa",
     "TMOManhwa +18"
    ],
-   "versionCode": 1,
-   "versionName": "1.0"
+   "versionCode": 2,
+   "versionName": "1.1"
   },
   {
    "apk": "apks/XD_Ext-opds-v1.2.apk",
@@ -183,8 +183,8 @@
    "versionName": "1.0"
   },
   {
-   "apk": "apks/XD_Ext-madara-v1.6.apk",
-   "description": "Motor para sitios Madara (WP-Manga): Inventario Oculto, Ragnarok Scanlation, Kazokuden, Hades / LatamToon, Inmortal Scan, House of Otakus, Taurus Fansub, Yuri-Online, MangasNoSekai y Bega Translation (estos dos tras Cloudflare: piden verificar en la app), y la zona +18 de Kazokuden, Yuri-Online, Bega, TopComicPorno, Toon-ES y VerManhwas. Admite un sitio Madara propio desde el engranaje. Requiere XD_Reader v2.3.0 o más nueva.",
+   "apk": "apks/XD_Ext-madara-v1.7.apk",
+   "description": "Motor para sitios Madara (WP-Manga): Inventario Oculto, Ragnarok Scanlation, Kazokuden, Hades / LatamToon, Inmortal Scan, House of Otakus, Taurus Fansub, Yuri-Online, MangasNoSekai (tras Cloudflare: pide verificar en la app), y la zona +18 de Kazokuden, Yuri-Online, Bega Translation (solo +18 hasta verificar su insignia), TopComicPorno, Toon-ES y VerManhwas. Admite un sitio Madara propio desde el engranaje. Requiere XD_Reader v2.3.0 o más nueva.",
    "name": "Madara",
    "package": "com.xdreader.ext.madara",
    "size": 45483,
@@ -198,7 +198,6 @@
     "Taurus Fansub (Madara)",
     "Yuri-Online (Madara)",
     "MangasNoSekai (Madara)",
-    "Bega Translation (Madara)",
     "TopComicPorno +18 (Madara)",
     "Kazokuden +18 (Madara)",
     "Yuri-Online +18 (Madara)",
@@ -206,8 +205,8 @@
     "Toon-ES +18 (Madara)",
     "VerManhwas +18 (Madara)"
    ],
-   "versionCode": 7,
-   "versionName": "1.6"
+   "versionCode": 8,
+   "versionName": "1.7"
   },
   {
    "apk": "apks/XD_Ext-mangaball-v1.2.apk",
