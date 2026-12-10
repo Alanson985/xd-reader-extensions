@@ -1,6 +1,32 @@
 {
  "extensions": [
   {
+   "apk": "apks/XD_Ext-coloresito-v1.0.apk",
+   "description": "Manhwa en español desde Coloresito; la zona +18 se separa con las marcas del propio sitio (s18, origen +19, género Adulto).",
+   "name": "Coloresito",
+   "package": "com.xdreader.ext.coloresito",
+   "size": 20907,
+   "sources": [
+    "Coloresito",
+    "Coloresito +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-frieren-v1.0.apk",
+   "description": "Manga en español desde FrierenManga, con su zona +18 separada (las obras importadas de sitios adultos).",
+   "name": "FrierenManga",
+   "package": "com.xdreader.ext.frieren",
+   "size": 29099,
+   "sources": [
+    "FrierenManga",
+    "FrierenManga +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
    "apk": "apks/XD_Ext-inmanga-v1.3.apk",
    "description": "Manga en español desde InManga.",
    "name": "InManga",
@@ -40,6 +66,21 @@
    "versionName": "1.5"
   },
   {
+   "apk": "apks/XD_Ext-leermanhwas-v1.0.apk",
+   "description": "Manhwa en español desde LeerManhwas y TMOManhwa (misma plataforma), con su zona +18 separada por sección en cada sitio.",
+   "name": "LeerManhwas",
+   "package": "com.xdreader.ext.leermanhwas",
+   "size": 25003,
+   "sources": [
+    "LeerManhwas",
+    "LeerManhwas +18",
+    "TMOManhwa",
+    "TMOManhwa +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
    "apk": "apks/XD_Ext-opds-v1.2.apk",
    "description": "Libros en EPUB desde catálogos OPDS: Project Gutenberg en español viene cargado y podés sumar otros catálogos desde el engranaje.",
    "name": "Libros OPDS",
@@ -53,8 +94,21 @@
    "versionName": "1.2"
   },
   {
-   "apk": "apks/XD_Ext-madara-v1.4.apk",
-   "description": "Motor para sitios Madara (WP-Manga): Inventario Oculto, Ragnarok Scanlation, Kazokuden, Hades / LatamToon, y la zona +18 de Mundo Manhwa y ApollComics. Admite un sitio Madara propio desde el engranaje.",
+   "apk": "apks/XD_Ext-mhscans-v1.0.apk",
+   "description": "Manhua y manhwa en español desde MHScans, separados por tipo.",
+   "name": "MHScans",
+   "package": "com.xdreader.ext.mhscans",
+   "size": 25003,
+   "sources": [
+    "MHScans",
+    "MHScans Manhwa"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-madara-v1.5.apk",
+   "description": "Motor para sitios Madara (WP-Manga): Inventario Oculto, Ragnarok Scanlation, Kazokuden, Hades / LatamToon, Inmortal Scan, House of Otakus, Taurus Fansub, Yuri-Online, Monopoly Scan, y la zona +18 de Mundo Manhwa, ApollComics y TopComicPorno. Admite un sitio Madara propio desde el engranaje.",
    "name": "Madara",
    "package": "com.xdreader.ext.madara",
    "size": 33195,
@@ -63,12 +117,36 @@
     "Ragnarok Scanlation (Madara)",
     "Kazokuden (Madara)",
     "Hades / LatamToon (Madara)",
+    "Inmortal Scan (Madara)",
+    "House of Otakus (Madara)",
+    "Taurus Fansub (Madara)",
+    "Yuri-Online (Madara)",
+    "Monopoly Scan (Madara)",
     "Mundo Manhwa +18 (Madara)",
     "ApollComics +18 (Madara)",
-    "Kazokuden +18 (Madara)"
+    "TopComicPorno +18 (Madara)",
+    "Kazokuden +18 (Madara)",
+    "Yuri-Online +18 (Madara)"
    ],
-   "versionCode": 5,
-   "versionName": "1.4"
+   "versionCode": 6,
+   "versionName": "1.5"
+  },
+  {
+   "apk": "apks/XD_Ext-mangaball-v1.0.apk",
+   "description": "Manhwa, manga y manhua en español desde MangaBall, separados por tipo y con su zona +18 marcada por el propio sitio (is18plus).",
+   "name": "MangaBall",
+   "package": "com.xdreader.ext.mangaball",
+   "size": 25003,
+   "sources": [
+    "MangaBall",
+    "MangaBall Manga",
+    "MangaBall Manhua",
+    "MangaBall +18",
+    "MangaBall Manga +18",
+    "MangaBall Manhua +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
   },
   {
    "apk": "apks/XD_Ext-mangadex-v1.5.apk",
@@ -88,6 +166,20 @@
    "versionName": "1.5"
   },
   {
+   "apk": "apks/XD_Ext-mangalect-v1.0.apk",
+   "description": "Manga, manhwa y manhua en español desde Mangalect (LeerMangaES), separados por tipo y con fechas de capítulo. El contenido adulto marcado por género queda excluido.",
+   "name": "Mangalect",
+   "package": "com.xdreader.ext.mangalect",
+   "size": 25003,
+   "sources": [
+    "Mangalect",
+    "Mangalect Manhwa",
+    "Mangalect Manhua"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
    "apk": "apks/XD_Ext-manhwaweb-v1.6.apk",
    "description": "Manhwa en español desde ManhwaWeb (y su variante +18).",
    "name": "ManhwaWeb",
@@ -99,6 +191,108 @@
    ],
    "versionCode": 7,
    "versionName": "1.6"
+  },
+  {
+   "apk": "apks/XD_Ext-melapelacomics-v1.0.apk",
+   "description": "Cómics occidentales +18 desde MelapelaComics: cada post es un cómic completo. Solo vive en la zona +18.",
+   "name": "MelapelaComics",
+   "package": "com.xdreader.ext.melapelacomics",
+   "size": 20907,
+   "sources": [
+    "MelapelaComics +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-omniscient-v1.0.apk",
+   "description": "Manhwa, manga y manhua en español desde Omniscient Scan, separados por tipo y con fechas de capítulo.",
+   "name": "Omniscient Scan",
+   "package": "com.xdreader.ext.omniscient",
+   "size": 25003,
+   "sources": [
+    "Omniscient Scan",
+    "Omniscient Scan Manga",
+    "Omniscient Scan Manhua"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-platinum-v1.0.apk",
+   "description": "Manga (yuri) en español desde Platinum Lily Scan; la zona +18 se separa con la clasificación NSFW del propio sitio.",
+   "name": "Platinum Lily Scan",
+   "package": "com.xdreader.ext.platinum",
+   "size": 20907,
+   "sources": [
+    "Platinum Lily Scan",
+    "Platinum Lily Scan +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-ranoa-v1.0.apk",
+   "description": "Manga en español desde Ranoa (catálogo Mushoku Tensei y sus spin-offs), con fechas de capítulo.",
+   "name": "Ranoa",
+   "package": "com.xdreader.ext.ranoa",
+   "size": 20907,
+   "sources": [
+    "Ranoa"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-skymangas-v1.0.apk",
+   "description": "Manhua, manhwa y manga en español desde SkyMangas (API JSON pública), separados por tipo y con fechas de capítulo.",
+   "name": "SkyMangas",
+   "package": "com.xdreader.ext.skymangas",
+   "size": 20907,
+   "sources": [
+    "SkyMangas",
+    "SkyMangas Manhwa",
+    "SkyMangas Manga"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-submanhwa-v1.0.apk",
+   "description": "Manhwa en español desde SubManhwa; la bandera adulta del propio sitio separa la zona +18. Las novelas de texto quedan fuera.",
+   "name": "SubManhwa",
+   "package": "com.xdreader.ext.submanhwa",
+   "size": 20907,
+   "sources": [
+    "SubManhwa",
+    "SubManhwa +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-uchuujin-v1.0.apk",
+   "description": "Manga en español desde UchuujinMangas, con fechas de capítulo.",
+   "name": "UchuujinMangas",
+   "package": "com.xdreader.ext.uchuujin",
+   "size": 25003,
+   "sources": [
+    "UchuujinMangas"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-webtoon-v1.0.apk",
+   "description": "Manhwa oficial en español desde WEBTOON (webtoons.com/es), con el Referer que su CDN exige para las imágenes.",
+   "name": "WEBTOON",
+   "package": "com.xdreader.ext.webtoon",
+   "size": 20907,
+   "sources": [
+    "WEBTOON ES"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
   }
  ]
 }
