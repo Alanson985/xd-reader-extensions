@@ -27,16 +27,54 @@
    "versionName": "1.0"
   },
   {
-   "apk": "apks/XD_Ext-inmanga-v1.3.apk",
-   "description": "Manga en español desde InManga.",
-   "name": "InManga",
-   "package": "com.xdreader.ext.inmanga",
-   "size": 20907,
+   "apk": "apks/XD_Ext-hmcdrscan-v1.0.apk",
+   "description": "Manga en español desde HOMOcdrs (API pública del sitio), con su zona +18 separada por géneros del propio sitio. Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "HOMOcdrs",
+   "package": "com.xdreader.ext.hmcdrscan",
+   "size": 29099,
    "sources": [
-    "InManga"
+    "HOMOcdrs",
+    "HOMOcdrs +18"
    ],
-   "versionCode": 4,
-   "versionName": "1.3"
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-heavenmanga-v1.0.apk",
+   "description": "Manhwa en español desde HeavenManga, con su zona +18 separada según la clasificación del propio sitio. Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "HeavenManga",
+   "package": "com.xdreader.ext.heavenmanga",
+   "size": 29099,
+   "sources": [
+    "HeavenManga",
+    "HeavenManga +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-ikuhentai-v1.0.apk",
+   "description": "Manga +18 tras Cloudflare (pide verificar en la app); solo zona +18. Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "IkUhentai",
+   "package": "com.xdreader.ext.ikuhentai",
+   "size": 29099,
+   "sources": [
+    "IkUhentai +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-ikigai-v1.0.apk",
+   "description": "Manhwa en español desde Ikigai; mezcla +18 sin marca, vive solo en la zona +18 (las imágenes piden verificar). Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "Ikigai Mangas",
+   "package": "com.xdreader.ext.ikigai",
+   "size": 29099,
+   "sources": [
+    "Ikigai Mangas +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
   },
   {
    "apk": "apks/XD_Ext-archive-v1.2.apk",
@@ -49,6 +87,18 @@
    ],
    "versionCode": 3,
    "versionName": "1.2"
+  },
+  {
+   "apk": "apks/XD_Ext-lectorfenix-v1.0.apk",
+   "description": "Manhwa en español desde LectorFenix (solo catálogo seguro). Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "LectorFenix",
+   "package": "com.xdreader.ext.lectorfenix",
+   "size": 25003,
+   "sources": [
+    "LectorFenix"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
   },
   {
    "apk": "apks/XD_Ext-lectormanga-v1.5.apk",
@@ -64,6 +114,19 @@
    ],
    "versionCode": 6,
    "versionName": "1.5"
+  },
+  {
+   "apk": "apks/XD_Ext-lectortmo-v1.0.apk",
+   "description": "Manhwa en español desde LectorTMO (sucesor TMO), con su zona +18 marcada por el propio sitio. Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "LectorTMO",
+   "package": "com.xdreader.ext.lectortmo",
+   "size": 29099,
+   "sources": [
+    "LectorTMO",
+    "LectorTMO +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
   },
   {
    "apk": "apks/XD_Ext-leermanhwas-v1.0.apk",
@@ -94,6 +157,19 @@
    "versionName": "1.2"
   },
   {
+   "apk": "apks/XD_Ext-loscomics-v1.0.apk",
+   "description": "Catálogo grande de manhwa en español desde LosComics, con su zona +18 separada por el propio sitio. Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "LosComics",
+   "package": "com.xdreader.ext.loscomics",
+   "size": 29099,
+   "sources": [
+    "LosComics",
+    "LosComics +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
    "apk": "apks/XD_Ext-mhscans-v1.0.apk",
    "description": "Manhua y manhwa en español desde MHScans, separados por tipo.",
    "name": "MHScans",
@@ -107,11 +183,11 @@
    "versionName": "1.0"
   },
   {
-   "apk": "apks/XD_Ext-madara-v1.5.apk",
-   "description": "Motor para sitios Madara (WP-Manga): Inventario Oculto, Ragnarok Scanlation, Kazokuden, Hades / LatamToon, Inmortal Scan, House of Otakus, Taurus Fansub, Yuri-Online, Monopoly Scan, y la zona +18 de Mundo Manhwa, ApollComics y TopComicPorno. Admite un sitio Madara propio desde el engranaje.",
+   "apk": "apks/XD_Ext-madara-v1.6.apk",
+   "description": "Motor para sitios Madara (WP-Manga): Inventario Oculto, Ragnarok Scanlation, Kazokuden, Hades / LatamToon, Inmortal Scan, House of Otakus, Taurus Fansub, Yuri-Online, MangasNoSekai y Bega Translation (estos dos tras Cloudflare: piden verificar en la app), y la zona +18 de Kazokuden, Yuri-Online, Bega, TopComicPorno, Toon-ES y VerManhwas. Admite un sitio Madara propio desde el engranaje. Requiere XD_Reader v2.3.0 o más nueva.",
    "name": "Madara",
    "package": "com.xdreader.ext.madara",
-   "size": 33195,
+   "size": 45483,
    "sources": [
     "Inventario Oculto (Madara)",
     "Ragnarok Scanlation (Madara)",
@@ -121,15 +197,17 @@
     "House of Otakus (Madara)",
     "Taurus Fansub (Madara)",
     "Yuri-Online (Madara)",
-    "Monopoly Scan (Madara)",
-    "Mundo Manhwa +18 (Madara)",
-    "ApollComics +18 (Madara)",
+    "MangasNoSekai (Madara)",
+    "Bega Translation (Madara)",
     "TopComicPorno +18 (Madara)",
     "Kazokuden +18 (Madara)",
-    "Yuri-Online +18 (Madara)"
+    "Yuri-Online +18 (Madara)",
+    "Bega Translation +18 (Madara)",
+    "Toon-ES +18 (Madara)",
+    "VerManhwas +18 (Madara)"
    ],
-   "versionCode": 6,
-   "versionName": "1.5"
+   "versionCode": 7,
+   "versionName": "1.6"
   },
   {
    "apk": "apks/XD_Ext-mangaball-v1.2.apk",
@@ -166,6 +244,19 @@
    "versionName": "1.5"
   },
   {
+   "apk": "apks/XD_Ext-themesia-v1.0.apk",
+   "description": "Sitios WordPress tema MangaThemesia tras Cloudflare (piden verificar en la app): BokugenTranslation (manga) y Bloom Scans (solo zona +18). Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "MangaThemesia",
+   "package": "com.xdreader.ext.themesia",
+   "size": 33195,
+   "sources": [
+    "BokugenTranslation",
+    "Bloom Scans +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
    "apk": "apks/XD_Ext-mangalect-v1.0.apk",
    "description": "Manga, manhwa y manhua en español desde Mangalect (LeerMangaES), separados por tipo y con fechas de capítulo. El contenido adulto marcado por género queda excluido.",
    "name": "Mangalect",
@@ -175,6 +266,19 @@
     "Mangalect",
     "Mangalect Manhwa",
     "Mangalect Manhua"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-manhwaonline-v1.0.apk",
+   "description": "Manhwa en español tras Cloudflare (pide verificar en la app), con su zona +18 separada por el propio sitio. Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "ManhwaOnline",
+   "package": "com.xdreader.ext.manhwaonline",
+   "size": 29099,
+   "sources": [
+    "ManhwaOnline",
+    "ManhwaOnline +18"
    ],
    "versionCode": 1,
    "versionName": "1.0"
@@ -193,13 +297,26 @@
    "versionName": "1.6"
   },
   {
-   "apk": "apks/XD_Ext-melapelacomics-v1.0.apk",
+   "apk": "apks/XD_Ext-melapelacomics-v1.1.apk",
    "description": "Cómics occidentales +18 desde MelapelaComics: cada post es un cómic completo. Solo vive en la zona +18.",
    "name": "MelapelaComics",
    "package": "com.xdreader.ext.melapelacomics",
-   "size": 20907,
+   "size": 25003,
    "sources": [
     "MelapelaComics +18"
+   ],
+   "versionCode": 2,
+   "versionName": "1.1"
+  },
+  {
+   "apk": "apks/XD_Ext-nanase-v1.0.apk",
+   "description": "Manga en español desde Nanase Project, con su zona +18 separada por el propio sitio. Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "Nanase Project",
+   "package": "com.xdreader.ext.nanase",
+   "size": 29099,
+   "sources": [
+    "Nanase Project",
+    "Nanase Project +18"
    ],
    "versionCode": 1,
    "versionName": "1.0"
@@ -219,6 +336,18 @@
    "versionName": "1.0"
   },
   {
+   "apk": "apks/XD_Ext-orckumangas-v1.0.apk",
+   "description": "Manga en español tras Cloudflare (pide verificar en la app); solo zona +18. Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "Orcku Mangas",
+   "package": "com.xdreader.ext.orckumangas",
+   "size": 29099,
+   "sources": [
+    "Orcku Mangas +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
    "apk": "apks/XD_Ext-platinum-v1.0.apk",
    "description": "Manga (yuri) en español desde Platinum Lily Scan; la zona +18 se separa con la clasificación NSFW del propio sitio.",
    "name": "Platinum Lily Scan",
@@ -227,6 +356,18 @@
    "sources": [
     "Platinum Lily Scan",
     "Platinum Lily Scan +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-plotnofansub-v1.0.apk",
+   "description": "Manhwa en español tras Cloudflare (pide verificar en la app); sin marca +18 por ítem, vive solo en la zona +18. Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "Plot Twist No Fansub",
+   "package": "com.xdreader.ext.plotnofansub",
+   "size": 29099,
+   "sources": [
+    "Plot Twist No Fansub +18"
    ],
    "versionCode": 1,
    "versionName": "1.0"
@@ -258,6 +399,31 @@
    "versionName": "1.0"
   },
   {
+   "apk": "apks/XD_Ext-spicyscan-v1.0.apk",
+   "description": "Manhwa en español desde Spicy Scan, con su zona +18 separada por origen y géneros del propio sitio. Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "Spicy Scan",
+   "package": "com.xdreader.ext.spicyscan",
+   "size": 25003,
+   "sources": [
+    "Spicy Scan",
+    "Spicy Scan +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-spnmanga-v1.0.apk",
+   "description": "Manga en español tras Cloudflare (pide verificar en la app); sin marca +18 por ítem, vive solo en la zona +18. Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "SpnManga",
+   "package": "com.xdreader.ext.spnmanga",
+   "size": 29099,
+   "sources": [
+    "SpnManga +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
    "apk": "apks/XD_Ext-submanhwa-v1.0.apk",
    "description": "Manhwa en español desde SubManhwa; la bandera adulta del propio sitio separa la zona +18. Las novelas de texto quedan fuera.",
    "name": "SubManhwa",
@@ -283,6 +449,19 @@
    "versionName": "1.0"
   },
   {
+   "apk": "apks/XD_Ext-vercomics-v1.0.apk",
+   "description": "Cómics +18 tras Cloudflare (piden verificar en la app): Chochox y VerComicsPorno, solo zona +18. Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "VerComics",
+   "package": "com.xdreader.ext.vercomics",
+   "size": 33195,
+   "sources": [
+    "Chochox +18",
+    "VerComicsPorno +18"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
    "apk": "apks/XD_Ext-webtoon-v1.0.apk",
    "description": "Manhwa oficial en español desde WEBTOON (webtoons.com/es), con el Referer que su CDN exige para las imágenes.",
    "name": "WEBTOON",
@@ -290,6 +469,19 @@
    "size": 20907,
    "sources": [
     "WEBTOON ES"
+   ],
+   "versionCode": 1,
+   "versionName": "1.0"
+  },
+  {
+   "apk": "apks/XD_Ext-zonatmo-v1.0.apk",
+   "description": "Manhwa en español desde ZonaTMO (sucesor TMO), con su zona +18 separada por géneros. Requiere XD_Reader v2.3.0 o más nueva.",
+   "name": "ZonaTMO",
+   "package": "com.xdreader.ext.zonatmo",
+   "size": 29099,
+   "sources": [
+    "ZonaTMO",
+    "ZonaTMO +18"
    ],
    "versionCode": 1,
    "versionName": "1.0"
